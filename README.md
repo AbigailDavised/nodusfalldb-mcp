@@ -1,5 +1,7 @@
 # NodusFallDB MCP Server (`nodusfalldb-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abigaildavised-nodusfalldb-mcp-28a026cc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abigaildavised-nodusfalldb-mcp-28a026cc)
+
 Standalone, zero-dependency read-only Model Context Protocol (MCP) server exposing structured reference data from [NodusFallDB](https://nodusfalldb.com/) for *Nodus Fall* (*Nodusfall* / 《源初之结》), HoYoverse's upcoming Unreal Engine 5 co-op action RPG.
 
 Every tool response preserves NodusFallDB's three-tier evidence taxonomy:
