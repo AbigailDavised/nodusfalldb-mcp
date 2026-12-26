@@ -1,0 +1,42 @@
+{
+  "name": "nodusfalldb-mcp",
+  "version": "1.0.0",
+  "description": "Read-only Model Context Protocol (MCP) server for NodusFallDB — evidence-tiered Nodus Fall release milestones, Gamescom 2026 combat loadouts, weapons, boss guides, and UE5 spec estimator.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "nodusfalldb-mcp": "./src/index.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "test": "node ./test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "nodusfall",
+    "nodus-fall",
+    "hoyoverse",
+    "gaming-database",
+    "build-calculator"
+  ],
+  "homepage": "https://nodusfalldb.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbigailDavised/nodusfalldb-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AbigailDavised/nodusfalldb-mcp/issues"
+  },
+  "author": "NodusFallDB Editorial Team <admin@nodusfalldb.com>",
+  "files": [
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.nodusfalldb/mcp",
+  "title": "NodusFallDB — Evidence-Tiered Nodus Fall Reference & Build Engine",
+  "description": "Query Nodus Fall release milestones, Gamescom 2026 demo loadouts, weapons, boss raid phases, and UE5 PC estimates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nodusfalldb.com",
+  "repository": {
+    "url": "https://github.com/AbigailDavised/nodusfalldb-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "nodusfalldb-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
